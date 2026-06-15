@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhinav Pramod kumar | E-Portfolio</title>
+  <meta name="description" content="Personal e-portfolio of Abhinav Pramod kumar, a B.Tech student specializing in Artificial Intelligence & Machine Learning at REVA University.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Abhinav<span>.</span></a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="menu-icon"></i>
+          <i data-lucide="x" class="close-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hero-badge">B.Tech Student @ REVA</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Abhinav</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I'm a <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Aspiring Artificial Intelligence and Machine Learning engineer. Passionate about solving complex problems through data science, deep learning, and robust software development.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Explore Work <i data-lucide="arrow-right"></i></a>
+            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/abhinav-pramod-kumar-b36589384" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="mailto:abhinavp24680@gmail.com" class="social-icon" aria-label="Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-container">
+          <div class="avatar-glow"></div>
+          <div class="avatar-frame text-avatar-frame">
+            <div class="text-avatar">A</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#about" aria-label="Scroll to About">
+          <span class="mouse">
+            <span class="wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">My Background</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="underline"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Pioneering intelligent solutions with AI & ML.</h3>
+            <p>
+              I am a Bachelor of Technology student specializing in Artificial Intelligence and Machine Learning at REVA University. My technical journey is centered around developing intelligent systems, extracting insights from data, and building robust software applications.
+            </p>
+            <p>
+              With a deep curiosity for emerging technologies, I enjoy bridging the gap between complex algorithmic concepts and functional, real-world applications. I am actively expanding my skillset through hands-on projects, focusing on machine learning pipelines, database design, and programming logic.
+            </p>
+            <div class="about-details">
+              <div class="detail-item">
+                <i data-lucide="map-pin"></i>
+                <div>
+                  <h4>Location</h4>
+                  <p>Bengaluru, Karnataka, India</p>
+                </div>
+              </div>
+              <div class="detail-item">
+                <i data-lucide="graduation-cap"></i>
+                <div>
+                  <h4>Education</h4>
+                  <p>REVA University (B.Tech AI & ML, 2025 - 2029)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about-cards">
+            <div class="info-card">
+              <div class="card-icon"><i data-lucide="brain"></i></div>
+              <h3>Artificial Intelligence</h3>
+              <p>Fascinated by neural networks, natural language processing, and advanced machine learning techniques to solve complex problems.</p>
+            </div>
+            <div class="info-card">
+              <div class="card-icon"><i data-lucide="database"></i></div>
+              <h3>Data Engineering</h3>
+              <p>Passionate about SQL databases, data cleaning, statistical modeling, and pipeline development for structured analysis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">My Toolkit</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="underline"></div>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <div class="skills-category-card">
+            <div class="category-header">
+              <i data-lucide="cpu"></i>
+              <h3>AI & Data Engineering</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-tag">Python</div>
+              <div class="skill-tag">SQL</div>
+              <div class="skill-tag">Artificial Intelligence</div>
+              <div class="skill-tag">Machine Learning</div>
+              <div class="skill-tag">Data Science</div>
+              <div class="skill-tag">C Programming</div>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="skills-category-card">
+            <div class="category-header">
+              <i data-lucide="layout"></i>
+              <h3>Web Technologies</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-tag">HTML5</div>
+              <div class="skill-tag">CSS3</div>
+              <div class="skill-tag">JavaScript (Basic)</div>
+              <div class="skill-tag">Responsive Design</div>
+              <div class="skill-tag">UI/UX Concepts</div>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="skills-category-card">
+            <div class="category-header">
+              <i data-lucide="wrench"></i>
+              <h3>Professional Strengths</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-tag">Emerging Technologies</div>
+              <div class="skill-tag">Git & GitHub</div>
+              <div class="skill-tag">VS Code</div>
+              <div class="skill-tag">Problem Solving</div>
+              <div class="skill-tag">Analytical Thinking</div>
+              <div class="skill-tag">Passionate about Work</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">Recent Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="underline"></div>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-placeholder gradient-1">
+                <i data-lucide="trending-up"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Pandas</span>
+              </div>
+              <h3 class="project-card-title">IntelliPredict Analytics</h3>
+              <p class="project-card-desc">
+                A predictive modeling engine developed in Python to analyze and forecast real-estate pricing trends in Bengaluru using regression analysis.
+              </p>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i data-lucide="external-link"></i> Analysis</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-placeholder gradient-2">
+                <i data-lucide="database"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">SQL</span>
+                <span class="tag">Database Design</span>
+                <span class="tag">Python</span>
+              </div>
+              <h3 class="project-card-title">EduAnalytics Engine</h3>
+              <p class="project-card-desc">
+                A structural query and reporting pipeline that aggregates academic metrics and analyzes learning progress indicators.
+              </p>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i data-lucide="external-link"></i> Schema</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-image">
+              <div class="project-image-placeholder gradient-3">
+                <i data-lucide="message-square"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">NLP</span>
+                <span class="tag">HTML/CSS</span>
+              </div>
+              <h3 class="project-card-title">NeuroClassify Engine</h3>
+              <p class="project-card-desc">
+                A lightweight Natural Language Processing model for textual sentiment analysis, paired with a web UI interface.
+              </p>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="GitHub Repository"><i data-lucide="github"></i> Code</a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i data-lucide="external-link"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">Get In Touch</span>
+          <h2 class="section-title">Connect With Me</h2>
+          <div class="underline"></div>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Let's start a conversation.</h3>
+            <p>Whether you're looking for an enthusiastic AI & ML intern, want to collaborate on a tech project, or just want to discuss emerging technologies, feel free to drop me a message.</p>
+            
+            <div class="contact-methods">
+              <a href="mailto:abhinavp24680@gmail.com" class="contact-method-item">
+                <div class="method-icon"><i data-lucide="mail"></i></div>
+                <div class="method-details">
+                  <span>Email</span>
+                  <strong>abhinavp24680@gmail.com</strong>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/abhinav-pramod-kumar-b36589384" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+                <div class="method-icon"><i data-lucide="linkedin"></i></div>
+                <div class="method-details">
+                  <span>LinkedIn</span>
+                  <strong>abhinav-pramod-kumar-b36589384</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+          
+          <div class="contact-form-container">
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="email">Your Email</label>
+                  <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Inquiry about Collaboration">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Hi Abhinav, I'd like to discuss..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Send Message <i data-lucide="send"></i>
+              </button>
+              <div id="form-feedback" class="form-feedback hidden"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Abhinav Pramod kumar. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/abhinav-pramod-kumar-b36589384" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="mailto:abhinavp24680@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+        <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
